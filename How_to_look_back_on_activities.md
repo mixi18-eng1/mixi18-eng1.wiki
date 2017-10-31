@@ -52,3 +52,6 @@
 ## その他
 
 なんかアレだったら Slack で投げてね 😇 
+
+[追記]
+特に意味は無いんだけど [GitHub Project](https://github.com/mixi18-eng1/mixi18-eng1/projects/1) を立ててみた。
